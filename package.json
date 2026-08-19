@@ -1,0 +1,12 @@
+{
+  "name": "herdeiros-de-aethra",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Jogo em JavaScript puro (sem build step) - servido por um servidor estatico local.",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "dev": "node scripts/serve.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

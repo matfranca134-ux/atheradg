@@ -1,0 +1,44 @@
+{
+  "agressor": {
+    "nome": "Agressor",
+    "descricao": "Avança sobre o alvo mais vulnerável (menor HP atual).",
+    "coragem": "alta",
+    "foge": false
+  },
+  "cacador": {
+    "nome": "Caçador",
+    "descricao": "Procura o membro do time com menor defesa — o mais isolado taticamente.",
+    "coragem": "media",
+    "foge": false
+  },
+  "atirador": {
+    "nome": "Atirador",
+    "descricao": "Mira a maior ameaça (maior poder de ataque do time).",
+    "coragem": "media",
+    "foge": false
+  },
+  "fanatico": {
+    "nome": "Fanático",
+    "descricao": "Não recua nunca. Ataca o alvo com mais HP, tentando abater o mais resistente.",
+    "coragem": "maxima",
+    "foge": false
+  },
+  "comandante": {
+    "nome": "Comandante",
+    "descricao": "Coragem máxima. Mira quem está prestes a agir, tentando quebrar o ritmo do time.",
+    "coragem": "maxima",
+    "foge": false
+  },
+  "covarde": {
+    "nome": "Covarde",
+    "descricao": "Hesita e recua quando um aliado cai ou o próprio HP fica crítico.",
+    "coragem": "baixa",
+    "foge": true
+  },
+  "aleatorio": {
+    "nome": "Instável",
+    "descricao": "Sem padrão de comportamento reconhecível — ataca um alvo qualquer.",
+    "coragem": "media",
+    "foge": false
+  }
+}

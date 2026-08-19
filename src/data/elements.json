@@ -1,0 +1,35 @@
+{
+  "elementos": [
+    { "id": "fisico", "nome": "Físico", "icone": "⚔️", "cor": "#c9c9c9" },
+    { "id": "fogo", "nome": "Fogo", "icone": "🔥", "cor": "#ff6b3d" },
+    { "id": "agua", "nome": "Água", "icone": "💧", "cor": "#4fa3ff" },
+    { "id": "gelo", "nome": "Gelo", "icone": "❄️", "cor": "#9fe8ff" },
+    { "id": "natureza", "nome": "Natureza", "icone": "🌿", "cor": "#6fcf5c" },
+    { "id": "terra", "nome": "Terra", "icone": "⛰️", "cor": "#b08d57" },
+    { "id": "raio", "nome": "Raio", "icone": "⚡", "cor": "#f5e34e" },
+    { "id": "vento", "nome": "Vento", "icone": "🌪️", "cor": "#bdf5e0" },
+    { "id": "radiante", "nome": "Radiante", "icone": "✨", "cor": "#fff3b0" },
+    { "id": "sombrio", "nome": "Sombrio", "icone": "🌑", "cor": "#8a5cf5" },
+    { "id": "arcano", "nome": "Arcano", "icone": "🔮", "cor": "#c58aff" },
+    { "id": "veneno", "nome": "Veneno", "icone": "☠️", "cor": "#8fd14f" }
+  ],
+  "matriz": {
+    "fisico": { "forte": [], "fraco": [] },
+    "fogo": { "forte": ["natureza", "gelo"], "fraco": ["agua", "terra"] },
+    "agua": { "forte": ["fogo", "terra"], "fraco": ["raio", "natureza"] },
+    "gelo": { "forte": ["agua", "vento"], "fraco": ["fogo", "terra"] },
+    "natureza": { "forte": ["agua", "terra"], "fraco": ["fogo", "veneno"] },
+    "terra": { "forte": ["raio", "fogo"], "fraco": ["agua", "natureza"] },
+    "raio": { "forte": ["agua"], "fraco": ["terra"] },
+    "vento": { "forte": ["veneno"], "fraco": ["gelo"] },
+    "radiante": { "forte": ["sombrio"], "fraco": ["arcano"] },
+    "sombrio": { "forte": ["radiante"], "fraco": ["radiante"] },
+    "arcano": { "forte": [], "fraco": ["arcano"] },
+    "veneno": { "forte": [], "fraco": ["natureza"] }
+  },
+  "multiplicadores": {
+    "vantagem": 1.25,
+    "resistencia": 0.75,
+    "neutro": 1.0
+  }
+}

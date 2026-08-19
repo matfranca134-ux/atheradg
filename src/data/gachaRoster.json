@@ -1,0 +1,632 @@
+[
+  {
+    "id": "ashryn_folhaferrea",
+    "nome": "Ashryn Folhaférrea",
+    "raridade": "comum",
+    "racaId": "elfo",
+    "classeId": "barbaro",
+    "descricao": "Elfa que trocou o arco pelos punhos, jurando defender a floresta com fúria bruta.",
+    "atributos": {
+      "FOR": 9,
+      "DES": 4,
+      "CON": 8,
+      "INT": 2
+    },
+    "hpMax": 60,
+    "mpMax": 8,
+    "habilidade": {
+      "id": "impeto_selvagem",
+      "nome": "Ímpeto Selvagem",
+      "descricao": "Aumenta o dano do próximo ataque em 60%.",
+      "custoMP": 0,
+      "cooldown": 3,
+      "tipo": "buff_ataque",
+      "duracao": 1,
+      "valor": 0.6
+    },
+    "sprite": "gacha_ashryn_folhaferrea.png"
+  },
+  {
+    "id": "brokk_runamente",
+    "nome": "Brokk Runamente",
+    "raridade": "comum",
+    "racaId": "anao",
+    "classeId": "mago",
+    "descricao": "Anão arquivista que gravou runas élficas em sua própria pele para canalizar magia.",
+    "atributos": {
+      "FOR": 3,
+      "DES": 5,
+      "CON": 4,
+      "INT": 9
+    },
+    "hpMax": 34,
+    "mpMax": 44,
+    "habilidade": {
+      "id": "runas_de_gelo",
+      "nome": "Runas de Gelo",
+      "descricao": "Conjura fragmentos de gelo rúnico que causam dano mágico.",
+      "custoMP": 9,
+      "cooldown": 1,
+      "tipo": "dano_magico",
+      "multiplicador": 1.8
+    },
+    "sprite": "gacha_brokk_runamente.png"
+  },
+  {
+    "id": "pippa_escudoleve",
+    "nome": "Pippa Escudoleve",
+    "raridade": "comum",
+    "racaId": "halfling",
+    "classeId": "guerreiro",
+    "descricao": "Pequena halfling que carrega um escudo do tamanho de sua própria história de bravura.",
+    "atributos": {
+      "FOR": 8,
+      "DES": 5,
+      "CON": 7,
+      "INT": 3
+    },
+    "hpMax": 55,
+    "mpMax": 11,
+    "habilidade": {
+      "id": "postura_inabalavel",
+      "nome": "Postura Inabalável",
+      "descricao": "+25% de defesa por 2 turnos.",
+      "custoMP": 0,
+      "cooldown": 3,
+      "tipo": "buff_defesa",
+      "duracao": 2,
+      "valor": 0.25
+    },
+    "sprite": "gacha_pippa_escudoleve.png"
+  },
+  {
+    "id": "ghrol_punho_de_luz",
+    "nome": "Ghrol Punho de Luz",
+    "raridade": "comum",
+    "racaId": "orc",
+    "classeId": "clerigo",
+    "descricao": "Orc que abandonou a guerra pela fé, curando os feridos com punhos antes usados para atacar.",
+    "atributos": {
+      "FOR": 6,
+      "DES": 4,
+      "CON": 6,
+      "INT": 7
+    },
+    "hpMax": 46,
+    "mpMax": 34,
+    "habilidade": {
+      "id": "bencao_da_terra_vermelha",
+      "nome": "Bênção da Terra Vermelha",
+      "descricao": "Recupera HP baseado em Inteligência.",
+      "custoMP": 9,
+      "cooldown": 1,
+      "tipo": "cura",
+      "multiplicador": 2.0
+    },
+    "sprite": "gacha_ghrol_punho_de_luz.png"
+  },
+  {
+    "id": "vexahl_escamasfurtivas",
+    "nome": "Vexahl Escamasfurtivas",
+    "raridade": "comum",
+    "racaId": "draconato",
+    "classeId": "ladino",
+    "descricao": "Draconato de escamas foscas, treinado para desaparecer entre sombras apesar do porte.",
+    "atributos": {
+      "FOR": 5,
+      "DES": 9,
+      "CON": 4,
+      "INT": 4
+    },
+    "hpMax": 38,
+    "mpMax": 16,
+    "habilidade": {
+      "id": "corte_de_garras",
+      "nome": "Corte de Garras",
+      "descricao": "Dano baseado em Destreza com chance de crítico aumentada.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico_des",
+      "multiplicador": 1.7
+    },
+    "sprite": "gacha_vexahl_escamasfurtivas.png"
+  },
+  {
+    "id": "rowan_trilhaverde",
+    "nome": "Rowan Trilhaverde",
+    "raridade": "comum",
+    "racaId": "humano",
+    "classeId": "patrulheiro",
+    "descricao": "Batedor humano que conhece cada trilha entre as vilas do reino de Aethra.",
+    "atributos": {
+      "FOR": 5,
+      "DES": 8,
+      "CON": 5,
+      "INT": 4
+    },
+    "hpMax": 42,
+    "mpMax": 18,
+    "habilidade": {
+      "id": "rede_de_espinhos",
+      "nome": "Rede de Espinhos",
+      "descricao": "Reduz a velocidade (iniciativa) do inimigo.",
+      "custoMP": 6,
+      "cooldown": 3,
+      "tipo": "debuff_velocidade",
+      "duracao": 2,
+      "valor": 0.35
+    },
+    "sprite": "gacha_rowan_trilhaverde.png"
+  },
+  {
+    "id": "dura_passoleve",
+    "nome": "Dura Passo-Leve",
+    "raridade": "comum",
+    "racaId": "anao",
+    "classeId": "ladino",
+    "descricao": "Anã ágil que aprendeu a se mover em silêncio pelas minas mais profundas.",
+    "atributos": {
+      "FOR": 5,
+      "DES": 9,
+      "CON": 4,
+      "INT": 4
+    },
+    "hpMax": 38,
+    "mpMax": 16,
+    "habilidade": {
+      "id": "golpe_nas_sombras_da_mina",
+      "nome": "Golpe nas Sombras da Mina",
+      "descricao": "Dano baseado em Destreza com chance de crítico aumentada.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico_des",
+      "multiplicador": 1.7
+    },
+    "sprite": "gacha_dura_passoleve.png"
+  },
+  {
+    "id": "tobin_vistalonga",
+    "nome": "Tobin Vista-Longa",
+    "raridade": "comum",
+    "racaId": "halfling",
+    "classeId": "patrulheiro",
+    "descricao": "Halfling de vista afiada, guia informal de caravanas pelos campos de Aethra.",
+    "atributos": {
+      "FOR": 5,
+      "DES": 8,
+      "CON": 5,
+      "INT": 4
+    },
+    "hpMax": 42,
+    "mpMax": 18,
+    "habilidade": {
+      "id": "laco_do_cacador",
+      "nome": "Laço do Caçador",
+      "descricao": "Reduz a velocidade (iniciativa) do inimigo.",
+      "custoMP": 6,
+      "cooldown": 3,
+      "tipo": "debuff_velocidade",
+      "duracao": 2,
+      "valor": 0.35
+    },
+    "sprite": "gacha_tobin_vistalonga.png"
+  },
+  {
+    "id": "lyanthe_orvalho_sagrado",
+    "nome": "Lyanthe Orvalho Sagrado",
+    "raridade": "incomum",
+    "racaId": "elfo",
+    "classeId": "clerigo",
+    "descricao": "Sacerdotisa élfica que reza aos espíritos da floresta antes de cada batalha.",
+    "atributos": {
+      "FOR": 7,
+      "DES": 5,
+      "CON": 7,
+      "INT": 8
+    },
+    "hpMax": 53,
+    "mpMax": 39,
+    "habilidade": {
+      "id": "orvalho_da_vida",
+      "nome": "Orvalho da Vida",
+      "descricao": "Recupera HP baseado em Inteligência.",
+      "custoMP": 9,
+      "cooldown": 1,
+      "tipo": "cura",
+      "multiplicador": 2.3
+    },
+    "sprite": "gacha_lyanthe_orvalho_sagrado.png"
+  },
+  {
+    "id": "zurgash_olho_de_tempestade",
+    "nome": "Zurgash Olho de Tempestade",
+    "raridade": "incomum",
+    "racaId": "orc",
+    "classeId": "mago",
+    "descricao": "Orc xamã que domou tempestades para lutar ao lado dos seus.",
+    "atributos": {
+      "FOR": 3,
+      "DES": 6,
+      "CON": 5,
+      "INT": 10
+    },
+    "hpMax": 40,
+    "mpMax": 50,
+    "habilidade": {
+      "id": "tempestade_verde",
+      "nome": "Tempestade Verde",
+      "descricao": "Dano mágico em área baseado em Inteligência.",
+      "custoMP": 11,
+      "cooldown": 1,
+      "tipo": "dano_magico",
+      "multiplicador": 2.1
+    },
+    "sprite": "gacha_zurgash_olho_de_tempestade.png"
+  },
+  {
+    "id": "kaethrys_escamas_de_aco",
+    "nome": "Kaethrys Escamas de Aço",
+    "raridade": "incomum",
+    "racaId": "draconato",
+    "classeId": "guerreiro",
+    "descricao": "Guerreiro draconato cujas escamas já pararam lâminas de aço encantado.",
+    "atributos": {
+      "FOR": 9,
+      "DES": 6,
+      "CON": 8,
+      "INT": 3
+    },
+    "hpMax": 63,
+    "mpMax": 12,
+    "habilidade": {
+      "id": "investida_das_escamas",
+      "nome": "Investida das Escamas",
+      "descricao": "Causa dano físico aumentado.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico",
+      "multiplicador": 1.7
+    },
+    "sprite": "gacha_kaethrys_escamas_de_aco.png"
+  },
+  {
+    "id": "marec_coracao_de_ferro",
+    "nome": "Marec Coração de Ferro",
+    "raridade": "incomum",
+    "racaId": "humano",
+    "classeId": "barbaro",
+    "descricao": "Ex-soldado humano que encontrou na fúria descontrolada sua última vocação.",
+    "atributos": {
+      "FOR": 10,
+      "DES": 5,
+      "CON": 9,
+      "INT": 2
+    },
+    "hpMax": 68,
+    "mpMax": 9,
+    "habilidade": {
+      "id": "sangue_fervente",
+      "nome": "Sangue Fervente",
+      "descricao": "Aumenta bastante o dano do próximo ataque, mas reduz a defesa.",
+      "custoMP": 0,
+      "cooldown": 3,
+      "tipo": "buff_ataque",
+      "duracao": 1,
+      "valor": 0.8
+    },
+    "sprite": "gacha_marec_coracao_de_ferro.png"
+  },
+  {
+    "id": "fendrel_passo_de_pedra",
+    "nome": "Fendrel Passo de Pedra",
+    "raridade": "incomum",
+    "racaId": "anao",
+    "classeId": "patrulheiro",
+    "descricao": "Batedor anão que rastreia inimigos pelas cavernas com precisão implacável.",
+    "atributos": {
+      "FOR": 6,
+      "DES": 9,
+      "CON": 6,
+      "INT": 5
+    },
+    "hpMax": 49,
+    "mpMax": 22,
+    "habilidade": {
+      "id": "flecha_da_montanha",
+      "nome": "Flecha da Montanha",
+      "descricao": "Ataque à distância com chance de crítico bastante aumentada.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico_des",
+      "multiplicador": 1.9
+    },
+    "sprite": "gacha_fendrel_passo_de_pedra.png"
+  },
+  {
+    "id": "wyn_faisca_curiosa",
+    "nome": "Wyn Faísca Curiosa",
+    "raridade": "incomum",
+    "racaId": "halfling",
+    "classeId": "mago",
+    "descricao": "Halfling curiosa que aprendeu magia arcana estudando pergaminhos roubados.",
+    "atributos": {
+      "FOR": 3,
+      "DES": 6,
+      "CON": 5,
+      "INT": 10
+    },
+    "hpMax": 40,
+    "mpMax": 50,
+    "habilidade": {
+      "id": "faisca_encantada",
+      "nome": "Faísca Encantada",
+      "descricao": "Dano mágico em área baseado em Inteligência.",
+      "custoMP": 11,
+      "cooldown": 1,
+      "tipo": "dano_magico",
+      "multiplicador": 2.1
+    },
+    "sprite": "gacha_wyn_faisca_curiosa.png"
+  },
+  {
+    "id": "ignara_chama_sagrada",
+    "nome": "Ignara Chama Sagrada",
+    "raridade": "raro",
+    "racaId": "draconato",
+    "classeId": "clerigo",
+    "descricao": "Clériga draconata cujo sopro se tornou uma chama purificadora sob a bênção dos deuses.",
+    "atributos": {
+      "FOR": 8,
+      "DES": 5,
+      "CON": 8,
+      "INT": 9
+    },
+    "hpMax": 60,
+    "mpMax": 44,
+    "habilidade": {
+      "id": "chama_purificadora",
+      "nome": "Chama Purificadora",
+      "descricao": "Recupera uma grande quantidade de HP baseado em Inteligência.",
+      "custoMP": 12,
+      "cooldown": 1,
+      "tipo": "cura",
+      "multiplicador": 2.6
+    },
+    "sprite": "gacha_ignara_chama_sagrada.png"
+  },
+  {
+    "id": "krusha_lamina_silenciosa",
+    "nome": "Krusha Lâmina Silenciosa",
+    "raridade": "raro",
+    "racaId": "orc",
+    "classeId": "ladino",
+    "descricao": "Orc que rejeitou a força bruta de seu povo em favor da precisão letal.",
+    "atributos": {
+      "FOR": 6,
+      "DES": 12,
+      "CON": 5,
+      "INT": 5
+    },
+    "hpMax": 49,
+    "mpMax": 20,
+    "habilidade": {
+      "id": "emboscada_brutal",
+      "nome": "Emboscada Brutal",
+      "descricao": "Dano baseado em Destreza com chance de crítico muito aumentada.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico_des",
+      "multiplicador": 2.1
+    },
+    "sprite": "gacha_krusha_lamina_silenciosa.png"
+  },
+  {
+    "id": "aelric_lamina_do_vento",
+    "nome": "Aelric Lâmina do Vento",
+    "raridade": "raro",
+    "racaId": "elfo",
+    "classeId": "guerreiro",
+    "descricao": "Guerreiro élfico cuja espada se move rápido demais para o olho acompanhar.",
+    "atributos": {
+      "FOR": 10,
+      "DES": 6,
+      "CON": 9,
+      "INT": 4
+    },
+    "hpMax": 71,
+    "mpMax": 14,
+    "habilidade": {
+      "id": "danca_das_laminas",
+      "nome": "Dança das Lâminas",
+      "descricao": "Causa dano físico bastante aumentado.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico",
+      "multiplicador": 1.9
+    },
+    "sprite": "gacha_aelric_lamina_do_vento.png"
+  },
+  {
+    "id": "cassian_arauto_arcano",
+    "nome": "Cassian Arauto Arcano",
+    "raridade": "raro",
+    "racaId": "humano",
+    "classeId": "mago",
+    "descricao": "Estudioso humano da Academia Arcana de Aethra, mestre em explosões de energia pura.",
+    "atributos": {
+      "FOR": 4,
+      "DES": 6,
+      "CON": 5,
+      "INT": 12
+    },
+    "hpMax": 44,
+    "mpMax": 58,
+    "habilidade": {
+      "id": "explosao_arcana",
+      "nome": "Explosão Arcana",
+      "descricao": "Dano mágico em área muito acima do normal.",
+      "custoMP": 13,
+      "cooldown": 1,
+      "tipo": "dano_magico",
+      "multiplicador": 2.4
+    },
+    "sprite": "gacha_cassian_arauto_arcano.png"
+  },
+  {
+    "id": "grimnir_punho_de_granito",
+    "nome": "Grimnir Punho de Granito",
+    "raridade": "raro",
+    "racaId": "anao",
+    "classeId": "barbaro",
+    "descricao": "Anão lendário entre os clãs das montanhas, dizem que sua cólera racha pedra.",
+    "atributos": {
+      "FOR": 12,
+      "DES": 5,
+      "CON": 10,
+      "INT": 3
+    },
+    "hpMax": 77,
+    "mpMax": 11,
+    "habilidade": {
+      "id": "colera_da_montanha",
+      "nome": "Cólera da Montanha",
+      "descricao": "Dobra o dano do próximo ataque, mas reduz a defesa por 1 turno.",
+      "custoMP": 0,
+      "cooldown": 3,
+      "tipo": "buff_ataque",
+      "duracao": 1,
+      "valor": 1.0
+    },
+    "sprite": "gacha_grimnir_punho_de_granito.png"
+  },
+  {
+    "id": "zephyrion_furia_draconiana",
+    "nome": "Zephyrion Fúria Draconiana",
+    "raridade": "epico",
+    "racaId": "draconato",
+    "classeId": "barbaro",
+    "descricao": "Descendente direto de um dragão ancião, sua fúria em combate é quase incontrolável.",
+    "atributos": {
+      "FOR": 14,
+      "DES": 6,
+      "CON": 12,
+      "INT": 3
+    },
+    "hpMax": 90,
+    "mpMax": 12,
+    "habilidade": {
+      "id": "investida_do_dragao",
+      "nome": "Investida do Dragão",
+      "descricao": "Dano físico que ignora parte da defesa inimiga.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_ignora_defesa",
+      "multiplicador": 1.8
+    },
+    "sprite": "gacha_zephyrion_furia_draconiana.png"
+  },
+  {
+    "id": "mordak_quebramuralhas",
+    "nome": "Mordak Quebra-Muralhas",
+    "raridade": "epico",
+    "racaId": "orc",
+    "classeId": "guerreiro",
+    "descricao": "Orc campeão que já derrubou os portões de três fortalezas sozinho.",
+    "atributos": {
+      "FOR": 12,
+      "DES": 8,
+      "CON": 10,
+      "INT": 4
+    },
+    "hpMax": 81,
+    "mpMax": 16,
+    "habilidade": {
+      "id": "golpe_devastador",
+      "nome": "Golpe Devastador",
+      "descricao": "Causa dano físico devastador.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico",
+      "multiplicador": 2.2
+    },
+    "sprite": "gacha_mordak_quebramuralhas.png"
+  },
+  {
+    "id": "selene_sombraveloz",
+    "nome": "Selene Sombraveloz",
+    "raridade": "epico",
+    "racaId": "humano",
+    "classeId": "ladino",
+    "descricao": "Assassina humana famosa nas cidades de Aethra por nunca deixar testemunhas... nem marcas.",
+    "atributos": {
+      "FOR": 8,
+      "DES": 14,
+      "CON": 6,
+      "INT": 6
+    },
+    "hpMax": 57,
+    "mpMax": 24,
+    "habilidade": {
+      "id": "mil_cortes",
+      "nome": "Mil Cortes",
+      "descricao": "Uma sequência de golpes velozes baseados em Destreza, com alta chance de crítico.",
+      "custoMP": 0,
+      "cooldown": 2,
+      "tipo": "dano_fisico_des",
+      "multiplicador": 2.3
+    },
+    "sprite": "gacha_selene_sombraveloz.png"
+  },
+  {
+    "id": "nyxandra_voz_da_tempestade",
+    "nome": "Nyxandra, Voz da Tempestade Eterna",
+    "raridade": "lendario",
+    "racaId": "draconato",
+    "classeId": "mago",
+    "descricao": "Draconata que fundiu magia arcana ao sangue de seus ancestrais, tornando-se lenda viva.",
+    "atributos": {
+      "FOR": 5,
+      "DES": 9,
+      "CON": 7,
+      "INT": 16
+    },
+    "hpMax": 59,
+    "mpMax": 78,
+    "habilidade": {
+      "id": "juizo_dos_ancestrais_draconicos",
+      "nome": "Juízo dos Ancestrais Dracônicos",
+      "descricao": "Invoca o poder de dragões ancestrais para um dano mágico devastador em área.",
+      "custoMP": 18,
+      "cooldown": 2,
+      "tipo": "dano_magico",
+      "multiplicador": 3.0
+    },
+    "sprite": "gacha_nyxandra_voz_da_tempestade.png"
+  },
+  {
+    "id": "thorgrid_forja_sagrada",
+    "nome": "Thorgrid, a Última Forja Sagrada",
+    "raridade": "lendario",
+    "racaId": "anao",
+    "classeId": "clerigo",
+    "descricao": "A última das clérigas-forjadoras anãs, capaz de curar feridas com o calor de sua fé.",
+    "atributos": {
+      "FOR": 10,
+      "DES": 7,
+      "CON": 10,
+      "INT": 12
+    },
+    "hpMax": 79,
+    "mpMax": 59,
+    "habilidade": {
+      "id": "bencao_da_forja_eterna",
+      "nome": "Bênção da Forja Eterna",
+      "descricao": "Recupera uma quantidade enorme de HP baseado em Inteligência.",
+      "custoMP": 16,
+      "cooldown": 2,
+      "tipo": "cura",
+      "multiplicador": 3.2
+    },
+    "sprite": "gacha_thorgrid_forja_sagrada.png"
+  }
+]
